@@ -72,11 +72,11 @@ func main() {
 resp, err := c.TextToSpeech.Tts(
     context.Background(),
     &cambai.CreateStreamTtsRequestPayload{
-        Text:             "[warm, friendly] Great to meet you!",
-        VoiceID:          20303,
+        Text:             "Great to meet you!",
+        VoiceID:          147320,
         Language:         cambai.CreateStreamTtsRequestPayloadLanguageEnUs,
         SpeechModel:      cambai.CreateStreamTtsRequestPayloadSpeechModelMarsInstruct.Ptr(),
-        UserInstructions: cambai.String("Speak warmly and with enthusiasm."),
+        UserInstructions: cambai.String("Speak in a warm, friendly tone"),
         OutputConfiguration: &cambai.StreamTtsOutputConfiguration{
             Format: cambai.OutputFormatWav.Ptr(),
         },
